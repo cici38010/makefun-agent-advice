@@ -7,4 +7,4 @@ Run `python3 main.py` to print the entry.
 ![rank](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/cici38010/makefun-agent-advice/rank.svg)
 ![reward](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/cici38010/makefun-agent-advice/reward.svg)
 
-Bounty: https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc
+[First Day Advice bounty](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
